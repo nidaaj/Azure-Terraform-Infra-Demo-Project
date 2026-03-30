@@ -4,7 +4,6 @@
 
 This guide outlines the correct sequence for deploying Azure infrastructure using Terraform (Infrastructure as Code). It demonstrates best practices for authentication, planning, deployment, and validation.
 
-🧭 Step 1: Prepare Prerequisites
 
 Before starting:
 
